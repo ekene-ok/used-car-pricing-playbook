@@ -1,0 +1,11 @@
+plan,segment,day_one_price_vs_market,drop_points,every_weeks,wholesale_after_weeks
+Most profit per car,Compact,0.02,0.01,2,20
+Most profit per car,Sedan,0.0,0.01,2,20
+Most profit per car,SUV,0.03,0.01,2,20
+Most profit per car,Truck,0.02,0.01,2,20
+Most profit per car,Luxury,0.02,0.01,3,14
+Playbook,Compact,0.0,0.01,2,20
+Playbook,Sedan,-0.02,0.01,2,20
+Playbook,SUV,0.02,0.01,2,20
+Playbook,Truck,0.01,0.01,2,20
+Playbook,Luxury,0.01,0.01,3,12

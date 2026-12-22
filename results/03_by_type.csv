@@ -1,0 +1,6 @@
+segment,cars,profit_per_car,weeks_held,share_never_sold,share_with_strong_export_offer
+SUV,2702,1363.0,5.7,0.094,0.146
+Truck,1160,1059.0,7.1,0.211,0.269
+Compact,2122,592.0,5.4,0.079,0.017
+Sedan,2148,28.0,7.0,0.185,0.031
+Luxury,868,-426.0,9.2,0.406,0.106

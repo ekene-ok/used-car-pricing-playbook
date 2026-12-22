@@ -1,0 +1,6 @@
+segment,chance_2pct_below,chance_at_market,chance_3pct_above
+Compact,0.347,0.267,0.172
+Sedan,0.241,0.183,0.117
+SUV,0.304,0.24,0.162
+Truck,0.202,0.165,0.12
+Luxury,0.1,0.089,0.074

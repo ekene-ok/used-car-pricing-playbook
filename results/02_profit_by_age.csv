@@ -1,0 +1,6 @@
+time_on_lot,cars,share_of_cars,share_of_spot_time,profit_per_car,total_profit
+1 to 2 weeks,2358,0.262,0.059,2517.0,5934253.0
+3 to 4 weeks,1662,0.185,0.101,1935.0,3215987.0
+5 to 8 weeks,2118,0.235,0.231,1177.0,2492151.0
+9 to 13 weeks,1446,0.161,0.268,-85.0,-122330.0
+"Never sold, wholesaled",1416,0.157,0.342,-3998.0,-5661638.0
