@@ -1,15 +1,17 @@
 # Used Car Pricing Playbook: What Price on Day One, and When Do We Let Go?
 
-**In one line:** pricing cars by type and sending poor fits straight to wholesale or export earns $7.5M a year from the same 600 parking spots, against $3.4M today.
+**In one line:** price cars by type, and don't put the wrong ones on the lot at all. That earns $7.5M a year from the same 600 parking spots, compared to $3.4M today.
 
-Pinderlane is a made-up online used car retailer. Today it uses one rule for every car: list it 3% above market, cut the price every three weeks, and wholesale whatever is left after 13 weeks. Using 9,000 made-up past sales, I asked: **what should each car cost on day one, when should the price drop, and which cars shouldn't be listed at all?**
+**Want to guess first?** [Try this one in my guessing game](https://ekene-ok.github.io/#a)
+
+Pinderlane is a made-up online used car retailer. Right now it treats every car the same: list it 3% above market, cut the price every three weeks, and wholesale whatever's left after 13 weeks. I used 9,000 made-up past sales to figure out three things: **what should each car cost on day one, when should the price drop, and which cars shouldn't be listed at all?**
 
 ## What I found
 
-- **Most of the expected profit disappears.** Pinderlane expects $2,372 when it buys a car and keeps $651. The biggest loss is cars that never sell and go to wholesale late
-- **Cars that never sell crowd out the rest.** They are 16% of cars but use 34% of all parking time, and lose about $4,000 each
-- **Deciding on day one matters more than the price.** Keeping today's prices, but sending poor fits to wholesale or export right away, adds $2.6M a year. New prices alone add $1.3M
-- **Chasing the most profit on each car earns less overall.** It makes $1,017 a car, against $960 for the playbook. But cars sit longer, so 1,800 fewer get sold and the year ends $1.4M lower
+- **Most of the profit they expect never shows up.** Pinderlane expects to make $2,372 when it buys a car, and it keeps $651. The biggest loss comes from cars that never sell and go to wholesale too late
+- **Cars that never sell get in the way of the ones that would.** They're 16% of the cars, but they take up 34% of the parking time and lose about $4,000 each
+- **What you do on day one matters more than the price.** If you keep today's prices and just send the wrong cars to wholesale or export right away, you make $2.6M more a year. New prices on their own add $1.3M
+- **Trying to make the most on every car makes you less overall.** You'd make $1,017 a car, compared to $960 with the playbook. But the cars sit longer, 1,800 fewer get sold, and you end the year $1.4M behind
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_yearly_profit_by_plan_dark.png">
@@ -28,9 +30,9 @@ Pinderlane is a made-up online used car retailer. Today it uses one rule for eve
 ## What I'd do
 
 1. **Sort every car on day one:** list it, wholesale it or export it. About a quarter shouldn't be listed
-2. **Price by type of car:** SUVs 2% above market, trucks and luxury 1% above, compacts at market and sedans 2% below. Then drop one point every two weeks (three for luxury)
-3. **Check how full the lot is every week.** The right price depends on it. If buying slows and spots sit empty, raise prices again
-4. **Test it on a third of cars for eight weeks** before changing everything, and compare profit per spot, not only profit per car
+2. **Price by type of car.** Start SUVs 2% above market, trucks and luxury 1% above, compacts at market and sedans 2% below. Then drop one point every two weeks (three weeks for luxury)
+3. **Check how full the lot is every week,** because the right price depends on it. If you're buying fewer cars and spots are sitting empty, bring prices back up
+4. **Try it on a third of the cars for eight weeks** before changing everything. Look at profit per parking spot too, since profit per car only tells you half the story
 
 ## Words used here
 
